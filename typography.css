@@ -1,0 +1,32 @@
+/* Shared type scale. Import after fonts.css and before page styles on every page.
+   Body copy and controls keep their readable size on mobile; only headings scale. */
+:root {
+  --font-body: 'DM Sans', Arial, sans-serif;
+  --font-heading: 'DM Serif Display', Georgia, serif;
+  --sans: var(--font-body);
+  --serif: var(--font-heading);
+  --text-body: 1rem;
+  --text-lead: clamp(1rem, 0.925rem + 0.3vw, 1.125rem);
+  --text-small: 0.875rem;
+  --text-caption: 0.75rem;
+  --text-micro: 0.6875rem;
+  --text-label: 0.75rem;
+  --text-control: 0.875rem;
+  --text-price: 1.25rem;
+  --text-product-title: clamp(1.25rem, 1.1rem + 0.45vw, 1.5rem);
+  --text-card-title: clamp(1.5rem, 1.3rem + 0.5vw, 1.75rem);
+  --text-section-title: clamp(2rem, 1.6rem + 1.5vw, 2.875rem);
+  --leading-body: 1.65;
+  --leading-ui: 1.45;
+  --leading-heading: 1.15;
+}
+
+body, .text-body { font-family: var(--font-body); font-size: var(--text-body); line-height: var(--leading-body); }
+.text-lead { font-size: var(--text-lead); line-height: var(--leading-body); }
+.text-small { font-size: var(--text-small); line-height: var(--leading-body); }
+.text-caption { font-size: var(--text-caption); line-height: var(--leading-ui); }
+.text-label { font-size: var(--text-label); font-weight: 600; line-height: var(--leading-ui); letter-spacing: 0.1em; }
+.text-control { font-size: var(--text-control); font-weight: 500; line-height: var(--leading-ui); }
+.text-price { font-size: var(--text-price); font-variant-numeric: tabular-nums; }
+.heading-section { font-family: var(--serif, Georgia, serif); font-size: var(--text-section-title); font-weight: 400; line-height: var(--leading-heading); }
+.heading-card { font-family: var(--serif, Georgia, serif); font-size: var(--text-card-title); font-weight: 400; line-height: 1.2; }

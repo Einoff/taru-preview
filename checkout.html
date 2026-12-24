@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta name="robots" content="noindex, nofollow">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Complete your TARU Naturals order with your contact and delivery details.">
+  <meta name="theme-color" content="#173f30">
+  <title>Checkout — TARU Naturals</title>
+  <link rel="icon" href="assets/taru-logo.webp" type="image/webp">
+  <link rel="stylesheet" href="assets/fonts.css">
+  <link rel="stylesheet" href="typography.css">
+  <link rel="stylesheet" href="store-shell.css">
+  <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+  <svg xmlns="http://www.w3.org/2000/svg" class="product-svg-library" aria-hidden="true"><defs>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 5l7 7-7 7"/></symbol>
+    <symbol id="bag" viewBox="0 0 24 24"><path d="M5 7h14l1 14H4L5 7Z"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/></symbol>
+    <symbol id="leaf" viewBox="0 0 32 32"><path d="M7 24C-1 7 20 8 26 3c4 17-2 24-14 22M5 29 22 12M12 22l-1-8m6 3 7 1"/></symbol>
+    <symbol id="truck" viewBox="0 0 24 24"><path d="M3 17V5h11v12m0-9h4l3 5v4h-2m-5 0h-4m-5 0H3m11-4h7"/><circle cx="7.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="17.5" r="2.5"/></symbol>
+    <symbol id="card" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 9h20M6 15h4"/></symbol>
+    <symbol id="tag" viewBox="0 0 24 24"><path d="M3 4h8l10 10-7 7L3 10V4Z"/><circle cx="7.5" cy="8" r="1"/></symbol>
+  </defs></svg>
+  <a class="product-skip" href="#checkout-main">Skip to checkout</a>
+  <header class="checkout-header">
+    <div class="product-wrap checkout-header__inner">
+      <a class="product-brand" href="index.html" aria-label="TARU Naturals home"><img src="assets/taru-logo.webp" alt="Taru Naturals" width="73" height="73"><span>NATURE’S WISDOM.<br>EVERYDAY NOURISHMENT.</span></a>
+      <p class="checkout-header__message">Good food. <em>Almost home.</em></p>
+      <a class="checkout-back" href="cart.html"><svg aria-hidden="true"><use href="#bag"/></svg>Back to your bag</a>
+    </div>
+  </header>
+
+  <main class="product-wrap checkout-page" id="checkout-main">
+    <header class="checkout-heading">
+      <div><p class="checkout-kicker">THE LAST LITTLE DETAILS</p><h1>Checkout.</h1><p>Let’s get your good things home.</p></div>
+      <ol class="checkout-steps" aria-label="Purchase steps">
+        <li class="is-complete"><a href="cart.html"><span aria-hidden="true">✓</span>Your bag</a></li>
+        <li aria-current="step"><span>02</span>Checkout</li>
+        <li><span>03</span>Confirmation</li>
+      </ol>
+    </header>
+
+    <div class="checkout-layout">
+      <form class="checkout-fields" id="checkout-form" aria-label="Checkout details">
+        <section class="checkout-panel" aria-labelledby="contact-title">
+          <div class="checkout-panel__heading"><span class="checkout-number" aria-hidden="true">01</span><div><h2 id="contact-title">Contact details</h2><p>For your order confirmation and delivery updates.</p></div></div>
+          <div class="checkout-field-grid">
+            <div class="checkout-field"><label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required disabled></div>
+            <div class="checkout-field"><label for="phone">Mobile number</label><div class="checkout-phone"><span aria-hidden="true">+91</span><input id="phone" name="phone" type="tel" autocomplete="tel-national" placeholder="10-digit mobile number" aria-label="Mobile number, country code +91" required disabled></div></div>
+          </div>
+        </section>
+
+        <section class="checkout-panel" aria-labelledby="address-title">
+          <div class="checkout-panel__heading"><span class="checkout-number" aria-hidden="true">02</span><div><h2 id="address-title">Delivery address</h2><p>Where should we send your order?</p></div></div>
+          <div class="checkout-field-grid">
+            <div class="checkout-field"><label for="first-name">First name</label><input id="first-name" name="first-name" autocomplete="given-name" type="text" placeholder="First name" required disabled></div>
+            <div class="checkout-field"><label for="last-name">Last name</label><input id="last-name" name="last-name" autocomplete="family-name" type="text" placeholder="Last name" required disabled></div>
+            <div class="checkout-field checkout-field--wide"><label for="address">Street address</label><input id="address" name="address" autocomplete="address-line1" type="text" placeholder="House / flat number, building and street" required disabled></div>
+            <div class="checkout-field checkout-field--wide"><label for="address-extra">Apartment, landmark, etc. <span>Optional</span></label><input id="address-extra" name="address-extra" autocomplete="address-line2" type="text" placeholder="Add a detail to help us find you" disabled></div>
+            <div class="checkout-field"><label for="postcode">PIN code</label><input id="postcode" name="postcode" autocomplete="postal-code" inputmode="numeric" type="text" maxlength="6" pattern="[0-9]{6}" placeholder="6-digit PIN code" required disabled></div>
+            <div class="checkout-field"><label for="city">Town / city</label><input id="city" name="city" autocomplete="address-level2" type="text" placeholder="Town or city" required disabled></div>
+            <div class="checkout-field"><label for="state">State / territory</label><select id="state" name="state" autocomplete="address-level1" required disabled><option value="" selected>Select state</option><option>Maharashtra</option></select></div>
+            <div class="checkout-field"><label for="country">Country</label><select id="country" name="country" autocomplete="country-name" disabled><option selected>India</option></select></div>
+          </div>
+          <label class="checkout-checkbox"><input type="checkbox" name="same-billing" checked disabled><span>Use this address for billing too</span></label>
+        </section>
+
+        <section class="checkout-panel checkout-panel--delivery" aria-labelledby="delivery-title">
+          <div class="checkout-panel__heading"><span class="checkout-number" aria-hidden="true">03</span><div><h2 id="delivery-title">Delivery</h2></div><span class="checkout-status">Awaiting address</span></div>
+          <div class="checkout-delivery-note"><svg aria-hidden="true"><use href="#truck"/></svg><p>Enter your delivery address to see available shipping options and charges.</p></div>
+        </section>
+
+        <section class="checkout-panel" aria-labelledby="payment-title">
+          <div class="checkout-panel__heading"><span class="checkout-number" aria-hidden="true">04</span><div><h2 id="payment-title">Payment</h2></div></div>
+          <div class="checkout-payment-option"><svg aria-hidden="true"><use href="#card"/></svg><div><h3>Pay online</h3><p>Choose your payment method on the next step.</p></div><span aria-hidden="true">→</span></div>
+          <p class="checkout-payment-note">Confirm your delivery details first. You can review the complete total before paying.</p>
+        </section>
+      </form>
+
+      <aside class="checkout-sidebar" aria-labelledby="order-title">
+        <section class="checkout-summary">
+          <header class="checkout-summary__heading"><div><p class="checkout-kicker">YOUR PANTRY PICKS</p><h2 id="order-title">Your order <span>3 items</span></h2></div><a href="cart.html">Edit bag</a></header>
+          <ul class="checkout-products">
+            <li class="checkout-product">
+              <a class="checkout-product__image checkout-product__image--oat" href="product.html"><img src="assets/himalayan-salt-mix.jpg" alt="Himalayan Pink Salt Millet Mix" width="72" height="84"><span aria-label="Quantity 1">1</span></a>
+              <div><h3><a href="product.html">Himalayan Pink Salt<br>Millet Mix</a></h3><p>100 g</p></div><strong>₹249</strong>
+            </li>
+            <li class="checkout-product">
+              <a class="checkout-product__image checkout-product__image--rose" href="shop.html#product-mathri"><img src="assets/jowar-mathri.webp" alt="Jowar Baked Mathri" width="72" height="84"><span aria-label="Quantity 1">1</span></a>
+              <div><h3><a href="shop.html#product-mathri">Jowar Baked Mathri</a></h3><p>150 g</p></div><strong>₹249</strong>
+            </li>
+            <li class="checkout-product">
+              <a class="checkout-product__image checkout-product__image--lavender" href="shop.html#product-tea"><img src="assets/blue-pea-tea.webp" alt="Blue Pea Flower Tea" width="72" height="84"><span aria-label="Quantity 1">1</span></a>
+              <div><h3><a href="shop.html#product-tea">Blue Pea Flower Tea</a></h3><p>30 g</p></div><strong>₹259</strong>
+            </li>
+          </ul>
+          <details class="checkout-promo"><summary><svg aria-hidden="true"><use href="#tag"/></svg>Have a promo code?<span aria-hidden="true">+</span></summary><div><label for="promo">Promo code</label><div class="checkout-promo__row"><input id="promo" type="text" placeholder="Enter code" disabled><button type="button" disabled>Apply</button></div></div></details>
+          <dl class="checkout-totals"><div><dt>Subtotal</dt><dd>₹757</dd></div><div><dt>Delivery</dt><dd>Awaiting address</dd></div></dl>
+          <div class="checkout-total"><div><span>Total before delivery</span><small>INR</small></div><strong>₹757</strong></div>
+          <p class="checkout-summary__note">Delivery charges will be included once your address is confirmed.</p>
+        </section>
+        <div class="checkout-roots"><svg aria-hidden="true"><use href="#leaf"/></svg><p><strong>Good for your pantry. Rooted in nature.</strong><span>Ancient ingredients and small farming communities, at the heart of TARU.</span></p></div>
+      </aside>
+
+      <div class="checkout-submit">
+        <button type="button" form="checkout-form" disabled>Continue to payment <svg aria-hidden="true"><use href="#arrow"/></svg></button>
+        <p>Complete your contact and delivery details to continue.</p>
+        <a href="cart.html"><svg aria-hidden="true"><use href="#arrow"/></svg>Return to your bag</a>
+      </div>
+    </div>
+  </main>
+  <footer class="checkout-footer"><div class="product-wrap"><span>© 2026 TARU Naturals</span><p>Need a hand with your order? <a href="mailto:hello@example.com">We’re here to help <span aria-hidden="true">↗</span></a></p></div></footer>
+</body>
+</html>
